@@ -29,3 +29,4 @@ The speed claim is measured in NET working time, not calendar time (the owner's 
 | # | Start | End | Net time used before it | Owner attention before it | Note |
 |---|---|---|---|---|---|
 | 1 | 2026-12-01 13:31:56 | 2026-12-01 14:32:57 | 0 h 56 m 43 s | 0 h 31 m 28 s | Owner's break (1 h 01 m 01 s). The clock and both budgets were configured inside it. |
+| 2 | 2026-12-01 14:45:09 | — | 1 h 08 m 55 s | 0 h 41 m 11 s | Owner's break. The owner's closing of phase 1 is pending. |
