@@ -10,17 +10,22 @@
   - public email medinajp95@gmail.com, replaced by a domain email once the domain exists;
   - the domain comes from DonWeb; the owner buys it later.
 - Budget: free services only (hosting, backend, LLM). The domain is the owner's only spend.
-- AI features: all 4 approved ("todo el resto lo veo bien"). The fit check runs on a FREE provider.
-  - A free serverless function holds the key and rate-limits.
-  - Research picks the provider and the host.
-- Bot (owner): "serious" means how it looks: name, README, tone, private data gone. The features stay the same.
+- AI features: all 4 approved ("todo el resto lo veo bien"). The fit check runs on a FREE provider, behind a free function that holds the key and rate-limits.
+- Host (working decision, owner's proposal 13:25): Vercel for the site and the functions.
+  - R2/R3 check the conditions; the fallback is Cloudflare Workers.
+  - If Vercel holds, phase 3 reverts the GitHub Pages setting.
+- Bot (owner 13:25): a clone in a new public repo, same features, professional face. The current bot stays as it is.
 - Work order, languages, style, proofs, stack and outward steps are all recorded in `.plans/definition.md`.
 
 ## In flight
 - (none). 1-site-foundation is parked: it stopped before its first write (no branch, no commit).
 
 ## Next
-- Owner closes phase 1 and answers the bot's two open points (definition.md § 10).
+- Owner: definition.md § 10, which covers:
+  - the profile for About and the fit check (needed before phase 5);
+  - the 2023 portfolio;
+  - the bot's name;
+  - the bot's public instance.
 - Phase 2: research orders for read-only agents, R1–R5 (definition.md § 11).
 - Draft order `2-process-data` stays uncommitted until phase 4 re-measures it.
 - Phase 3 inherits lane 1's measurements:

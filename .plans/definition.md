@@ -27,7 +27,7 @@ The claim states the measured duration ("first prompt to production: X h Y m"), 
   - GitHub: https://github.com/medinajuanpablo-dev
   - Email: medinajp95@gmail.com, replaced by a domain email once the domain exists.
 - CV: a placeholder PDF until the owner sends the real one.
-- Domain: the owner buys it at DonWeb, later. Until then the site lives at https://medinajuanpablo-dev.github.io/.
+- Domain: the owner buys it at DonWeb, later. Until then the site lives at the host's free subdomain (§ 6).
 
 ## 4. Structure
 - **Home:**
@@ -70,18 +70,26 @@ Rejected:
 - a live agent editing the site: an abuse vector;
 - a voice clone: impersonation.
 
-Backend: a static site cannot keep a key secret, so a free serverless function holds the key and enforces the limits. Research picks the provider and the host from these candidates:
-- Cloudflare Workers, with Workers AI or Gemini's free tier;
-- Vercel or Netlify functions.
+Backend: a static site cannot keep a key secret, so a free serverless function holds the key and enforces the limits.
+- **Host, working decision (2026-12-01 13:2x, owner's proposal):** Vercel, for the static site and the functions (key, limits, MCP).
+  - It is already in use on this host: CLI 59.23, with 2 projects linked.
+  - Each branch gets a preview URL, so the owner reviews Hero variants before production.
+- **Research R2/R3 must confirm:**
+  - the Hobby terms allow a portfolio that also seeks clients;
+  - rate limiting is free;
+  - production deploys can be gated on CI;
+  - a free LLM is reachable from a function (Vercel AI Gateway's free credit, Gemini's free tier, others).
+- **Fallback:** Cloudflare Workers for the function only.
 
-## 7. The bot's serious version
-The features stay the same; what changes is how it looks:
-- a neutral name;
-- a one-page professional README;
-- no in-joke or insult strings;
-- the group's name and chat id removed.
+## 7. The bot's serious version (owner, 2026-12-01 13:25)
+A clone in a NEW public repo, with fresh history. It works exactly like the current bot; only its face changes:
+- a neutral name (proposed: **Unfurl**, because it turns a link into the media itself);
+- a professional README in English;
+- neutral user-facing strings, with no in-jokes or insult replies;
+- no trace of the group's name or chat id.
 
-The open points are in § 10.
+The current bot and its repo stay exactly as they are.
+No public instance (default): a media downloader open to anyone invites abuse and copyright trouble. The case study shows the real flow instead.
 
 ## 8. Languages and style
 - Languages: EN (default), ES, FR, DE and PT.
@@ -93,12 +101,14 @@ The open points are in § 10.
 ## 9. Constraints
 - Free services only; the domain is the owner's only spend.
 - The repo is public, so nothing private is ever committed. The facts stay in `.private/`.
-- Outward steps the owner authorized: a public repo, a push per landing, and deploys.
+- Outward steps the owner authorized:
+  - a public repo, a push per landing, and deploys;
+  - a new public repo for the bot's clone (13:25).
 - These are still asked each time:
   - anything about the 2023 portfolio;
   - any purchase;
   - any message;
-  - the bot's repos.
+  - the current bot's repo.
 - Process (owner's call):
   1. define;
   2. research;
@@ -108,23 +118,27 @@ The open points are in § 10.
   - Nothing is implemented before phase 5.
 
 ## 10. Open, for the owner
-- **Bot repo:**
-  - Option A: a new clean public repo with fresh history, and the current one made private.
-  - Option B: clean the current repo in place. Its history keeps the group's name and chat id.
-  - Default: A.
-- **Bot replies in the group:**
-  - Option A: they also turn serious, which the group's members will see.
-  - Option B: only the public face changes.
-  - Default: B, and the group keeps its own instance.
+- **Profile for About and the fit check:**
+  - Paste the CV or the LinkedIn text. Fill in what neither has: years of experience, main stack, roles and employers that can be named, location and time zone, languages, and work mode (remote, full-time, contract, freelance).
+  - Needed before phase 5. Without it, the fit check can only reason over the 5 projects.
+- **The 2023 portfolio:**
+  - Proposal: archive it renamed `portfolio-2023`, with a notice linking to the new site, and give the new repo the name `portfolio`.
+  - Default: yes.
+- **Bot name:** Unfurl. Default: yes.
+- **Bot public instance:** default no (§ 7).
 
 ## 11. Research (phase 2): what it must settle
 - **R1 References:** senior and AI-native portfolios, and animated technical heroes, worth beating (2025–26).
-- **R2 AI backend:** compare free LLM providers against free serverless hosts.
-  - Providers: limits, terms (including training on inputs), structured output, quality in all 5 languages, latency.
-  - Hosts: secrets, rate limiting, CORS, MCP support.
+- **R2 AI backend, Vercel first:**
+  - Hobby terms for a portfolio that also seeks clients;
+  - free rate limiting;
+  - production deploys gated on CI;
+  - functions for the key and for MCP.
+  - The free LLM it can call (AI Gateway credit, Gemini free tier, others): limits, terms (training on inputs), structured output, quality in all 5 languages, latency.
+  - Fallback host: Cloudflare Workers.
 - **R3 Stack check:**
   - Astro: current version, i18n, islands;
-  - GitHub Pages with a custom domain at DonWeb;
+  - Vercel with a custom domain at DonWeb;
   - Lighthouse CI, and Playwright + axe on Windows;
   - Hero animation tech that fits a Lighthouse-100 budget;
   - fonts.

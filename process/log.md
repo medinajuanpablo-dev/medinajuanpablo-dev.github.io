@@ -25,3 +25,5 @@ never estimated. Times are UTC-3.
 | 13:20:56 | Define | Lane 1 stopped before landing: it was phase-3 work dispatched early. Its WIP stays on an unmerged branch. |
 | 13:21 | Define | Definition of record written (`.plans/definition.md`). Two open points are left for the owner. |
 | 13:22:45 | Define | Lane 1 confirmed stopped before its first write: no code was produced. Its ticket is parked, and its measurements go to phase 3. |
+| 13:25:30 | Define | The owner proposes Vercel instead of Cloudflare. The bot's serious version becomes a clone in a new repo, with the current bot left untouched. |
+| 13:28 | Define | Measured: Vercel CLI 59.23 is installed and 2 projects are already linked on this host. The earlier assumption that Vercel needed a new login was wrong. Working decision: Vercel for the site and the functions, pending research on Hobby terms, free rate limiting and CI-gated deploys. |
