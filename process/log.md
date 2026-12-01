@@ -17,3 +17,10 @@ never estimated. Times are UTC-3.
 | 13:02:51 | Research | 4 read-only analysts dispatched in parallel to inventory the 5 projects for case studies: facts with evidence only, no writes. |
 | 13:03:57 | Ship | Public repo created on GitHub. Its `created_at` is the first third-party timestamp of this build. |
 | 13:04 | Define | AI features proposal sent: live build-telemetry Hero, fit check, MCP server + llms.txt, ask-your-AI links. |
+| 13:04:14–13:05:43 | Research | The 4 analysts reported: lawyer, tools, the agent system, and the bot plus the-defense. Their facts went to a private, gitignored file; only VERIFIED facts may reach the site. |
+| 13:12:31 | Ship | GitHub Pages switched from branch builds to CI deploys. |
+| 13:14:43 | Plan | Protocol (stack, 5 gates, traps) and order 1 committed. Run opened: dispatch until 06:30, outward = push, at most 2 writing lanes. 7 calls taken without the owner were logged for the owner to revert. Featured work chosen by the overseer: lawyer, the-defense, the agent system. |
+| 13:15:04 | Build | Lane 1 dispatched: site skeleton, quality gates, CI and deploy. |
+| 13:18:01 | Define | The owner sets a 5-phase process: define, research, foundation and configuration, plan, implement. The owner also answers: a free LLM provider, a DonWeb domain later, a public email, and that the bot's "serious version" is about how it looks. |
+| 13:20:56 | Define | Lane 1 stopped before landing: it was phase-3 work dispatched early. Its WIP stays on an unmerged branch. |
+| 13:21 | Define | Definition of record written (`.plans/definition.md`). Two open points are left for the owner. |
