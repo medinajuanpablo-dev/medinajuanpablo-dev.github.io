@@ -1,11 +1,14 @@
-# Portfolio live by 2026-12-02 08:00 UTC-3 proving extreme quality, speed and minimal-supervision AI automation, each with a number anyone can re-check
+# Portfolio live within 24 h of NET working time (pausable, `process/clock.md`), proving extreme quality, speed and minimal-supervision AI automation, each with a number anyone can re-check
 
 ## Decided
 - Process (owner, 13:18): 1 define → 2 deep research → 3 foundation + full config → 4 full plan → 5 implement.
   - Nothing is implemented before phase 5.
-  - Time boxes (mine): 1 by 13:45 · 2 to 15:15 · 3 to 16:45 · 4 to 17:30 · 5 dispatches to 06:30 · final QA to 08:00.
+  - Net budgets (mine): define ≤1 h 15 · research 1 h 30 · foundation 1 h 30 · plan 0 h 45 · implement ≤16 h · QA 1 h 30 · slack ~1 h.
 - Definition of record: `.plans/definition.md`, the owner-facing decisions. This board holds state and the order of attention.
-- T0 = 2026-12-01 12:35:13 UTC-3 (session 8eff0445). The 08:00 deadline is hard.
+- T0 = 2026-12-01 12:35:13 UTC-3 (session 8eff0445).
+  - Budget: 24 h NET. Proposed; the owner confirms it.
+  - The clock runs while the owner or any agent works. Its rule and the pauses live in `process/clock.md`.
+  - The run's wall-clock deadline is set at each resume, to the net time left.
 - Owner contact:
   - public email medinajp95@gmail.com, replaced by a domain email once the domain exists;
   - the domain comes from DonWeb; the owner buys it later.
