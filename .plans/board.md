@@ -17,10 +17,14 @@
 - Work order, languages, style, proofs, stack and outward steps are all recorded in `.plans/definition.md`.
 
 ## In flight
-- 1-site-foundation · lane · dispatched 13:15 · STOPPED by the owner's process (stop sent 13:20).
-  - It is phase-3 work that ran early. Its WIP stays on branch `site-foundation`, not landed; phase 3 decides its fate.
+- (none). 1-site-foundation is parked: it stopped before its first write (no branch, no commit).
 
 ## Next
 - Owner closes phase 1 and answers the bot's two open points (definition.md § 10).
 - Phase 2: research orders for read-only agents, R1–R5 (definition.md § 11).
 - Draft order `2-process-data` stays uncommitted until phase 4 re-measures it.
+- Phase 3 inherits lane 1's measurements:
+  - `.npmrc` gets `min-release-age=7` and `ignore-scripts=true` (npm 11.11);
+  - `node --test` with an empty glob exits 0;
+  - robots.txt is derived from `site`;
+  - technical-seo wants an h2, ≥200 words and internal links on the home.
