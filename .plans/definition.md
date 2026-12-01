@@ -15,6 +15,10 @@ anyone can re-check.
 
 The claim states the measured duration ("first prompt to production: X h Y m"), never a round "1 day".
 
+Minimal supervision is not absence of judgment (owner, 13:28): the owner's time goes to decisions, never to
+execution. The Process tab shows every change of direction (`process/steering.md`): what it replaced, and what it
+changed. That includes the overseer's mistakes the owner caught.
+
 ## 2. Audience and what they should do
 - Recruiters hiring for senior roles: contact, LinkedIn, CV.
 - Direct clients: contact about a project.
@@ -37,7 +41,7 @@ The claim states the measured duration ("first prompt to production: X h Y m"), 
   - About;
   - Contact.
 - **Work:** one page per case study (5 in total).
-- **Process:** the build's timeline, metrics and log (`process/log.md`), with the board and the orders shown as artifacts.
+- **Process:** the build's timeline, metrics and log (`process/log.md`), plus the owner's steering (`process/steering.md`), with the board and the orders shown as artifacts.
 - **Fit check:** its own page or a home section; the plan decides.
 - Every page in 5 languages.
 

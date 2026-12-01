@@ -15,6 +15,7 @@
   - R2/R3 check the conditions; the fallback is Cloudflare Workers.
   - If Vercel holds, phase 3 reverts the GitHub Pages setting.
 - Bot (owner 13:25): a clone in a new public repo, same features, professional face. The current bot stays as it is.
+- Steering (owner 13:28): every change of direction goes into `process/steering.md`, in the same turn, and is shown on the Process tab. Phase 4 joins it to the owner messages in draft order 2.
 - Work order, languages, style, proofs, stack and outward steps are all recorded in `.plans/definition.md`.
 
 ## In flight
