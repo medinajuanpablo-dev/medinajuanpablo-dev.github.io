@@ -25,11 +25,7 @@
 - (none). 1-site-foundation is parked: it stopped before its first write (no branch, no commit).
 
 ## Next
-- Owner: definition.md § 10, which covers:
-  - the profile for About and the fit check (needed before phase 5);
-  - the 2023 portfolio;
-  - the bot's name;
-  - the bot's public instance.
+- Owner: close phase 1. That confirms the defaults in definition.md § 10. The profile input is due before phase 5.
 - Phase 2: research orders for read-only agents, R1–R5 (definition.md § 11).
 - Draft order `2-process-data` stays uncommitted until phase 4 re-measures it.
 - Phase 3 inherits lane 1's measurements:
