@@ -3,7 +3,9 @@
 The speed claim is measured in NET working time, not calendar time (the owner's rule).
 
 - **T0:** 2026-12-01 12:35:13 UTC-3, the first prompt.
-- **Budget:** 24 h net. Proposed by the overseer; the owner has not confirmed it yet.
+- **Budgets, confirmed by the owner:**
+  - 24 h of net working time;
+  - at most 6 h of it may be the owner's attention.
 - **When the clock runs:**
   - The clock runs while anyone works, the owner or any agent. It stops only when everything is still.
   - A pause starts at the owner's pause message and ends at the owner's resume message, both taken from the
@@ -13,10 +15,17 @@ The speed claim is measured in NET working time, not calendar time (the owner's 
   - Agents working alone while the owner rests count as working time. That is the minimal-supervision proof.
 - **Nothing inside a pause counts:** no time, no owner messages and no commits enter the metrics. The clock itself
   is configured only inside a pause.
-- **Net time = (latest record − T0) − Σ pauses.** The pauses are published below, so anyone can recompute it from
-  the repo's timestamps.
+- **Net time = (latest record − T0) − Σ pauses.**
+- **Owner attention:**
+  - For each owner message, count the time since the later of two moments: the owner's previous message, or the
+    overseer's last visible message. Cap it at 30 min.
+  - The cap counts against the claim: beyond 30 min the owner is assumed away, yet 30 min are still counted.
+  - Pauses are excluded.
+  - The writing time of the first prompt is not on record, so it is not counted.
+- The pauses are published below, so anyone can recompute both numbers from the transcript and the repo's
+  timestamps.
 
 ## Pauses (UTC-3)
-| # | Start | End | Net time used before it | Note |
-|---|---|---|---|---|
-| 1 | 2026-12-01 13:31:56 | — | 0 h 56 m 43 s | Owner's break. The clock rule was configured inside it. |
+| # | Start | End | Net time used before it | Owner attention before it | Note |
+|---|---|---|---|---|---|
+| 1 | 2026-12-01 13:31:56 | — | 0 h 56 m 43 s | 0 h 31 m 28 s | Owner's break. The clock and both budgets were configured inside it. |

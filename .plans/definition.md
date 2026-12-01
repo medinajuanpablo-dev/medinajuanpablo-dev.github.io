@@ -4,7 +4,7 @@ The owner-facing decisions of record. The board points here, and research and th
 made here, in place, with its date.
 
 ## 1. Objective
-A portfolio, live within a budget of 24 h of NET working time from T0, that proves three things about its owner.
+A portfolio, live within a budget of 24 h of NET working time from T0 (owner confirmed), that proves three things about its owner.
 The clock can be paused; its rule and the pauses are in `process/clock.md`. Each proof is a number anyone can
 re-check.
 
@@ -12,7 +12,7 @@ re-check.
 |---|---|
 | Extreme quality | Lighthouse 100 in all 4 categories and 0 axe violations on the live URL; 0 console errors; correct from 360 to 2560 px; green CI on a public repo whose code is itself part of the portfolio |
 | Speed | Net working time from T0 (2026-12-01 12:35:13, the first prompt) to live: wall clock minus the published pauses, cross-checked against GitHub's push and deploy timestamps |
-| Automation with minimal supervision | The owner's messages and words against wall-clock time; agents, orders, landings and rejections, from the run's own records |
+| Automation with minimal supervision | The owner's attention against net time (budget: at most 6 h of the 24 h), computed by the published rule in `process/clock.md`; the owner's messages and words; agents, orders, landings and rejections, from the run's own records |
 
 The claim states the measured duration ("first prompt to production: X h Y m"), never a round "1 day".
 

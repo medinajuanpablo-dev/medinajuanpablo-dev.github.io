@@ -6,7 +6,7 @@
   - Net budgets (mine): define ≤1 h 15 · research 1 h 30 · foundation 1 h 30 · plan 0 h 45 · implement ≤16 h · QA 1 h 30 · slack ~1 h.
 - Definition of record: `.plans/definition.md`, the owner-facing decisions. This board holds state and the order of attention.
 - T0 = 2026-12-01 12:35:13 UTC-3 (session 8eff0445).
-  - Budget: 24 h NET. Proposed; the owner confirms it.
+  - Budget (owner confirmed): 24 h NET, of which at most 6 h of the owner's attention. Both are computed by the rules in `process/clock.md`.
   - The clock runs while the owner or any agent works. Its rule and the pauses live in `process/clock.md`.
   - The run's wall-clock deadline is set at each resume, to the net time left.
 - Owner contact:
